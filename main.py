@@ -26,9 +26,6 @@ from PySide6.QtWidgets import (
     QSplitter, QScrollArea, QDialog, QMenu, QRadioButton, QButtonGroup, QInputDialog
 )
 
-# Use a permanent user-data folder instead of the script/exe folder.
-# This is critical for PyInstaller one-file builds because __file__ can point
-# to a temporary extraction folder that disappears when the app closes.
 def get_app_dir():
     base = os.environ.get("APPDATA")
     if base:
