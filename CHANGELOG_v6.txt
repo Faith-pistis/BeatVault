@@ -1,0 +1,4 @@
+BeatVault update:
+- Fixed CSV export freeze by removing the native Windows save dialog.
+- Export CSV now saves automatically to the app's exports folder with a timestamped filename.
+- Key field now supports Major/Minor values, for example C Maj, C Min, C# Maj, C# Min.

@@ -1,0 +1,9 @@
+BeatVault update:
+- Added selectable recording source:
+  1. Windows Output Loopback
+  2. Audio Interface / Mic Input
+- Audio Interface / Mic Input can capture Focusrite inputs, Focusrite loopback channels if exposed by the driver, USB mics, VB-CABLE, VoiceMeeter, etc.
+- Added local/offline Hum Search.
+- Added Rebuild Index for saved beats.
+- Hum Search records a short mic/interface query, extracts local audio features, and returns the closest matching saved beats.
+- Uses librosa when available, with a lightweight fallback feature extractor.

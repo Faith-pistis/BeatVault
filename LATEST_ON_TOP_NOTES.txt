@@ -1,0 +1,6 @@
+BeatVault update:
+- Saved beats are persisted to %APPDATA%\BeatVault.
+- After saving a beat, it is immediately inserted at the top of the catalog table.
+- Editing and saving an existing beat also moves it to the top.
+- If a beat name already exists, overwrite confirmation still appears.
+- Table numbering now follows the displayed order.

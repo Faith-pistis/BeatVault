@@ -1,0 +1,7 @@
+BeatVault update:
+- Removed the purple pause/wave icon from each catalog row.
+- Header gear now opens a helpful Catalog Options dialog.
+- The waveform preview now draws a real amplitude envelope from the recorded/attached audio file.
+- Selecting a beat loads its saved audio waveform into the preview panel.
+- Backup / Export now creates a zip backup of the catalog JSON, audio folder, and exports folder.
+- Choose a OneDrive or Google Drive synced folder in the backup dialog to back up to cloud storage.

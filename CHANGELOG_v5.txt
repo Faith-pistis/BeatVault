@@ -1,0 +1,6 @@
+BeatVault update:
+- Export CSV now exports the visible filtered catalog and confirms the saved file path.
+- Right-click any beat row for Edit Properties or Delete Beat.
+- Delete from right-click uses the same confirmation safety prompt.
+- Statistics opens as a professional page/dialog with summary cards and bar charts.
+- Total recorded seconds now counts only beats with an attached/recorded audio file.

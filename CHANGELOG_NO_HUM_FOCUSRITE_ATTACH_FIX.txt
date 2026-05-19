@@ -1,0 +1,10 @@
+BeatVault update:
+- Removed Hum Search and Rebuild Index from the interface and code.
+- Removed local AI/hum-search dependencies to make the app lighter and easier to build.
+- Improved audio source selection:
+  1. Windows Output Loopback
+  2. Audio Interface / Mic Input
+  3. ASIO Input (if available through Python/PortAudio)
+- Added ASIO device scan. If Focusrite USB ASIO is not exposed by the Python sounddevice backend, the app now tells you to use Focusrite WDM/Loopback, Windows loopback, VB-CABLE, or VoiceMeeter.
+- Fixed Attach Existing Audio using a non-native file dialog.
+- Attach Existing Audio now opens the file manager, accepts WAV/MP3/FLAC/AIFF, copies the selected file into the app audio folder, and links it to the beat.

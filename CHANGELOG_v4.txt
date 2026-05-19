@@ -1,0 +1,4 @@
+BeatVault update:
+- Added delete confirmation for existing beats.
+- After saving a beat, the form fields are cleared automatically.
+- Existing real-time search and filters are preserved.

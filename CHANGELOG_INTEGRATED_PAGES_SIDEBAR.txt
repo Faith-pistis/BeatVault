@@ -1,0 +1,4 @@
+BeatVault update:
+- Categories, Tags, Settings, Statistics, and About now open as integrated in-app pages instead of popups.
+- The attach-audio file browser now includes a left sidebar with This PC, Desktop, Documents, Downloads, Music, Videos, and available drives.
+- Back, Forward, and Up navigation buttons remain in the attach-audio browser.

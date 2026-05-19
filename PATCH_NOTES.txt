@@ -1,0 +1,3 @@
+CSV export patch:
+- Fixed undefined EXPORT_DIR variable typo.
+- Export CSV should now work correctly.

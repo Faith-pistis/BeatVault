@@ -1,0 +1,8 @@
+BeatVault persistence fix:
+- Catalog is now saved to the permanent Windows user-data folder:
+  %APPDATA%\BeatVault\beatvault_library.json
+- Audio snippets are saved to:
+  %APPDATA%\BeatVault\audio
+- Exports are saved to:
+  %APPDATA%\BeatVault\exports
+- This fixes the issue where saved beats disappeared after closing the app, especially in PyInstaller one-file builds.

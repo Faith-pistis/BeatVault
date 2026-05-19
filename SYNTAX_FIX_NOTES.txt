@@ -1,0 +1,12 @@
+BeatVault syntax fix package
+
+Fix applied:
+- Corrected indentation of FEATURE_DIR.mkdir(exist_ok=True) inside export_csv.
+- Verified main.py compile status: OK
+
+Your previous build failed because Python saw:
+    try:
+        EXPORT_DIR.mkdir(...)
+    FEATURE_DIR.mkdir(...)
+
+The FEATURE_DIR line was not indented inside the try block.

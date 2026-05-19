@@ -1,0 +1,372 @@
+275 INFO: PyInstaller: 6.20.0, contrib hooks: 2026.5
+276 INFO: Python: 3.13.1
+307 INFO: Platform: Windows-11-10.0.26200-SP0
+307 INFO: Python environment: C:\Users\olawo\AppData\Local\Programs\Python\Python313
+311 INFO: Removing temporary files and cleaning cache in C:\Users\olawo\AppData\Local\pyinstaller
+982 WARNING: Failed to collect submodules for 'PySide6.scripts.deploy_lib' because importing 'PySide6.scripts.deploy_lib' raised: ModuleNotFoundError: No module named 'project_lib'
+7731 WARNING: collect_data_files - skipping data collection for module 'sounddevice' as it is not a package.
+7732 WARNING: collect_dynamic_libs - skipping library collection for module 'sounddevice' as it is not a package.
+11975 WARNING: collect_data_files - skipping data collection for module 'soundfile' as it is not a package.
+11975 WARNING: collect_dynamic_libs - skipping library collection for module 'soundfile' as it is not a package.
+789 WARNING: Failed to collect submodules for 'numpy.f2py.tests' because importing 'numpy.f2py.tests' raised: ModuleNotFoundError: No module named 'pytest'
+15936 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\olawo\\Downloads\\Beat Vault\\5-19-2026',
+ 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip',
+ 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs',
+ 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib',
+ 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313',
+ 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages',
+ 'C:\\Users\\olawo\\Downloads\\Beat Vault\\5-19-2026']
+16587 INFO: Appending 'binaries' from .spec
+16624 INFO: Appending 'datas' from .spec
+17122 INFO: checking Analysis
+17122 INFO: Building Analysis because Analysis-00.toc is non existent
+17122 INFO: Looking for Python shared library...
+17122 INFO: Using Python shared library: C:\Users\olawo\AppData\Local\Programs\Python\Python313\python313.dll
+17122 INFO: Running Analysis Analysis-00.toc
+17122 INFO: Target bytecode optimization level: 0
+17122 INFO: Initializing module dependency graph...
+17124 INFO: Initializing module graph hook caches...
+17228 INFO: Analyzing modules for base_library.zip ...
+18957 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+21496 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+23600 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+25499 INFO: Caching module dependency graph...
+25541 INFO: Analyzing C:\Users\olawo\Downloads\Beat Vault\5-19-2026\main.py
+25752 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+26988 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+27489 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+27849 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+28408 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+29942 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+30110 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+32668 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+32670 INFO: SetuptoolsInfo: initializing cached setuptools info...
+34638 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+35224 INFO: Processing standard module hook 'hook-soundcard.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\soundcard\\__pyinstaller'
+35489 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+35873 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+35929 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36018 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36019 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+36045 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36046 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+36530 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36973 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+36975 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36996 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36997 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+37350 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+37351 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+37396 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+37514 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+37515 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+38123 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+38124 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+39151 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+39152 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+40419 INFO: Processing standard module hook 'hook-soundfile.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40517 INFO: Processing standard module hook 'hook-sounddevice.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40541 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+40795 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+41043 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+45338 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+49854 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+74517 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+79397 INFO: Analyzing hidden import 'PySide6.Qt3DAnimation'
+79503 INFO: Processing standard module hook 'hook-PySide6.Qt3DAnimation.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+81511 INFO: Processing standard module hook 'hook-PySide6.Qt3DCore.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+82724 INFO: Processing standard module hook 'hook-PySide6.Qt3DRender.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+90485 INFO: Processing standard module hook 'hook-PySide6.QtOpenGL.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+95344 INFO: Analyzing hidden import 'PySide6.Qt3DExtras'
+95538 INFO: Processing standard module hook 'hook-PySide6.Qt3DExtras.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+96836 INFO: Analyzing hidden import 'PySide6.Qt3DInput'
+96884 INFO: Processing standard module hook 'hook-PySide6.Qt3DInput.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+97669 INFO: Analyzing hidden import 'PySide6.Qt3DLogic'
+97711 INFO: Processing standard module hook 'hook-PySide6.Qt3DLogic.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+98494 INFO: Analyzing hidden import 'PySide6.QtAsyncio'
+98556 INFO: Analyzing hidden import 'PySide6.QtAxContainer'
+98592 INFO: Processing standard module hook 'hook-PySide6.QtAxContainer.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+99437 INFO: Analyzing hidden import 'PySide6.QtBluetooth'
+99622 INFO: Processing standard module hook 'hook-PySide6.QtBluetooth.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+100279 INFO: Analyzing hidden import 'PySide6.QtCanvasPainter'
+100636 INFO: Processing standard module hook 'hook-PySide6.QtQuick.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+103403 INFO: Processing standard module hook 'hook-PySide6.QtQml.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+150259 INFO: Analyzing hidden import 'PySide6.QtCharts'
+150580 INFO: Processing standard module hook 'hook-PySide6.QtCharts.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+151786 INFO: Analyzing hidden import 'PySide6.QtConcurrent'
+151806 INFO: Processing standard module hook 'hook-PySide6.QtConcurrent.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+152265 INFO: Analyzing hidden import 'PySide6.QtDBus'
+152336 INFO: Processing standard module hook 'hook-PySide6.QtDBus.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+153077 INFO: Analyzing hidden import 'PySide6.QtDataVisualization'
+153268 INFO: Processing standard module hook 'hook-PySide6.QtDataVisualization.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+154364 INFO: Analyzing hidden import 'PySide6.QtDesigner'
+154442 INFO: Processing standard module hook 'hook-PySide6.QtDesigner.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+156845 INFO: Analyzing hidden import 'PySide6.QtGraphs'
+157138 INFO: Processing standard module hook 'hook-PySide6.QtGraphs.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+158476 INFO: Analyzing hidden import 'PySide6.QtGraphsWidgets'
+158519 INFO: Processing standard module hook 'hook-PySide6.QtGraphsWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+159084 INFO: Processing standard module hook 'hook-PySide6.QtQuickWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+159934 INFO: Analyzing hidden import 'PySide6.QtHelp'
+159977 INFO: Processing standard module hook 'hook-PySide6.QtHelp.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+160834 INFO: Analyzing hidden import 'PySide6.QtHttpServer'
+160885 INFO: Processing standard module hook 'hook-PySide6.QtHttpServer.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+161686 INFO: Analyzing hidden import 'PySide6.QtLocation'
+161803 INFO: Processing standard module hook 'hook-PySide6.QtLocation.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+163519 INFO: Processing standard module hook 'hook-PySide6.QtPositioning.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+165462 INFO: Analyzing hidden import 'PySide6.QtMultimedia'
+165621 INFO: Processing standard module hook 'hook-PySide6.QtMultimedia.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+168770 INFO: Analyzing hidden import 'PySide6.QtMultimediaWidgets'
+168786 INFO: Processing standard module hook 'hook-PySide6.QtMultimediaWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+169536 INFO: Analyzing hidden import 'PySide6.QtNetworkAuth'
+169594 INFO: Processing standard module hook 'hook-PySide6.QtNetworkAuth.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+170456 INFO: Analyzing hidden import 'PySide6.QtNfc'
+170519 INFO: Processing standard module hook 'hook-PySide6.QtNfc.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+171326 INFO: Analyzing hidden import 'PySide6.QtOpenGLWidgets'
+171343 INFO: Processing standard module hook 'hook-PySide6.QtOpenGLWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+172069 INFO: Analyzing hidden import 'PySide6.QtPdf'
+172109 INFO: Processing standard module hook 'hook-PySide6.QtPdf.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+173117 INFO: Analyzing hidden import 'PySide6.QtPdfWidgets'
+173137 INFO: Processing standard module hook 'hook-PySide6.QtPdfWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+173871 INFO: Analyzing hidden import 'PySide6.QtPrintSupport'
+173911 INFO: Processing standard module hook 'hook-PySide6.QtPrintSupport.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+174814 INFO: Analyzing hidden import 'PySide6.QtQuick3D'
+174847 INFO: Processing standard module hook 'hook-PySide6.QtQuick3D.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+175806 INFO: Analyzing hidden import 'PySide6.QtQuickControls2'
+175818 INFO: Processing standard module hook 'hook-PySide6.QtQuickControls2.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+176534 INFO: Analyzing hidden import 'PySide6.QtQuickTest'
+176544 INFO: Analyzing hidden import 'PySide6.QtRemoteObjects'
+176588 INFO: Processing standard module hook 'hook-PySide6.QtRemoteObjects.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+177391 INFO: Analyzing hidden import 'PySide6.QtScxml'
+177434 INFO: Processing standard module hook 'hook-PySide6.QtScxml.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+178462 INFO: Analyzing hidden import 'PySide6.QtSensors'
+178528 INFO: Processing standard module hook 'hook-PySide6.QtSensors.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+179739 INFO: Analyzing hidden import 'PySide6.QtSerialBus'
+179818 INFO: Processing standard module hook 'hook-PySide6.QtSerialBus.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+182065 INFO: Analyzing hidden import 'PySide6.QtSerialPort'
+182091 INFO: Processing standard module hook 'hook-PySide6.QtSerialPort.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+182810 INFO: Analyzing hidden import 'PySide6.QtSpatialAudio'
+182840 INFO: Processing standard module hook 'hook-PySide6.QtSpatialAudio.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+183708 INFO: Analyzing hidden import 'PySide6.QtSql'
+183786 INFO: Processing standard module hook 'hook-PySide6.QtSql.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+186023 INFO: Analyzing hidden import 'PySide6.QtStateMachine'
+186064 INFO: Processing standard module hook 'hook-PySide6.QtStateMachine.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+186781 INFO: Analyzing hidden import 'PySide6.QtSvg'
+186803 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+187536 INFO: Analyzing hidden import 'PySide6.QtSvgWidgets'
+187550 INFO: Processing standard module hook 'hook-PySide6.QtSvgWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+188342 INFO: Analyzing hidden import 'PySide6.QtTest'
+188390 INFO: Processing standard module hook 'hook-PySide6.QtTest.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+189289 INFO: Analyzing hidden import 'PySide6.QtTextToSpeech'
+189316 INFO: Processing standard module hook 'hook-PySide6.QtTextToSpeech.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+190801 INFO: Analyzing hidden import 'PySide6.QtUiTools'
+190815 INFO: Processing standard module hook 'hook-PySide6.QtUiTools.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+191614 INFO: Analyzing hidden import 'PySide6.QtWebChannel'
+191628 INFO: Processing standard module hook 'hook-PySide6.QtWebChannel.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+192391 INFO: Analyzing hidden import 'PySide6.QtWebEngineCore'
+192523 INFO: Processing standard module hook 'hook-PySide6.QtWebEngineCore.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+195101 INFO: Analyzing hidden import 'PySide6.QtWebEngineQuick'
+195129 INFO: Processing standard module hook 'hook-PySide6.QtWebEngineQuick.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+195976 INFO: Analyzing hidden import 'PySide6.QtWebEngineWidgets'
+195997 INFO: Processing standard module hook 'hook-PySide6.QtWebEngineWidgets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+196855 INFO: Analyzing hidden import 'PySide6.QtWebSockets'
+196886 INFO: Processing standard module hook 'hook-PySide6.QtWebSockets.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+197565 INFO: Analyzing hidden import 'PySide6.QtWebView'
+197586 INFO: Analyzing hidden import 'PySide6.QtXml'
+197633 INFO: Processing standard module hook 'hook-PySide6.QtXml.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+198307 INFO: Analyzing hidden import 'PySide6._config'
+198317 INFO: Analyzing hidden import 'PySide6._git_pyside_version'
+198327 INFO: Analyzing hidden import 'PySide6.scripts'
+198328 INFO: Analyzing hidden import 'PySide6.scripts.deploy'
+198349 INFO: Analyzing hidden import 'PySide6.scripts.metaobjectdump'
+198382 INFO: Analyzing hidden import 'PySide6.scripts.project'
+198414 INFO: Analyzing hidden import 'PySide6.scripts.project_lib'
+198565 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+198609 INFO: Analyzing hidden import 'PySide6.scripts.pyside_tool'
+198633 INFO: Analyzing hidden import 'PySide6.scripts.qml'
+198654 INFO: Analyzing hidden import 'PySide6.scripts.qtpy2cpp'
+198668 INFO: Analyzing hidden import 'PySide6.support'
+198677 INFO: Analyzing hidden import 'PySide6.support.deprecated'
+198686 INFO: Analyzing hidden import 'PySide6.support.generate_pyi'
+198701 INFO: Analyzing hidden import 'soundcard.__pyinstaller'
+198709 INFO: Analyzing hidden import 'soundcard.__pyinstaller.conftest'
+198861 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+201502 INFO: Analyzing hidden import 'soundcard.__pyinstaller.hook-soundcard'
+201511 INFO: Analyzing hidden import 'soundcard.__pyinstaller.test_soundcard'
+201519 INFO: Analyzing hidden import 'numpy._configtool'
+201529 INFO: Analyzing hidden import 'numpy._core._exceptions'
+201547 INFO: Analyzing hidden import 'numpy._core._multiarray_tests'
+201547 INFO: Analyzing hidden import 'numpy._core._operand_flag_tests'
+201548 INFO: Analyzing hidden import 'numpy._core._rational_tests'
+201548 INFO: Analyzing hidden import 'numpy._core._simd'
+201558 INFO: Analyzing hidden import 'numpy._core._struct_ufunc_tests'
+201558 INFO: Analyzing hidden import 'numpy._core._umath_tests'
+201572 INFO: Analyzing hidden import 'numpy._core.cversions'
+201581 INFO: Analyzing hidden import 'numpy._pyinstaller'
+201582 INFO: Analyzing hidden import 'numpy._pyinstaller.hook-numpy'
+201583 INFO: Analyzing hidden import 'numpy._typing._extended_precision'
+201592 INFO: Analyzing hidden import 'numpy._utils._pep440'
+201618 INFO: Analyzing hidden import 'numpy.conftest'
+201639 INFO: Analyzing hidden import 'numpy.core._dtype'
+201647 INFO: Analyzing hidden import 'numpy.core._dtype_ctypes'
+201656 INFO: Analyzing hidden import 'numpy.core._internal'
+201666 INFO: Analyzing hidden import 'numpy.core._multiarray_umath'
+201677 INFO: Analyzing hidden import 'numpy.core.arrayprint'
+201686 INFO: Analyzing hidden import 'numpy.core.defchararray'
+201694 INFO: Analyzing hidden import 'numpy.core.einsumfunc'
+201703 INFO: Analyzing hidden import 'numpy.core.fromnumeric'
+201711 INFO: Analyzing hidden import 'numpy.core.function_base'
+201721 INFO: Analyzing hidden import 'numpy.core.getlimits'
+201729 INFO: Analyzing hidden import 'numpy.core.multiarray'
+201739 INFO: Analyzing hidden import 'numpy.core.numeric'
+201747 INFO: Analyzing hidden import 'numpy.core.numerictypes'
+201756 INFO: Analyzing hidden import 'numpy.core.overrides'
+201764 INFO: Analyzing hidden import 'numpy.core.records'
+201773 INFO: Analyzing hidden import 'numpy.core.shape_base'
+201782 INFO: Analyzing hidden import 'numpy.core.umath'
+201790 INFO: Analyzing hidden import 'numpy.f2py.__main__'
+201799 INFO: Analyzing hidden import 'numpy.f2py._src_pyf'
+201822 INFO: Analyzing hidden import 'numpy.fft.tests'
+201823 INFO: Analyzing hidden import 'numpy.fft.tests.test_helper'
+201843 INFO: Analyzing hidden import 'numpy.fft.tests.test_pocketfft'
+201902 INFO: Analyzing hidden import 'numpy.lib._user_array_impl'
+201925 INFO: Analyzing hidden import 'numpy.lib.tests'
+201926 INFO: Analyzing hidden import 'numpy.lib.tests.test__datasource'
+201960 INFO: Analyzing hidden import 'numpy.lib.tests.test__iotools'
+201988 INFO: Analyzing hidden import 'numpy.lib.tests.test__version'
+202000 INFO: Analyzing hidden import 'numpy.lib.tests.test_array_utils'
+202010 INFO: Analyzing hidden import 'numpy.lib.tests.test_arraypad'
+202097 INFO: Analyzing hidden import 'numpy.lib.tests.test_arraysetops'
+202181 INFO: Analyzing hidden import 'numpy.lib.tests.test_arrayterator'
+202194 INFO: Analyzing hidden import 'numpy.lib.tests.test_format'
+202263 INFO: Analyzing hidden import 'numpy.lib.tests.test_function_base'
+202650 INFO: Analyzing hidden import 'numpy.lib.tests.test_histograms'
+202715 INFO: Analyzing hidden import 'numpy.lib.tests.test_index_tricks'
+202772 INFO: Analyzing hidden import 'numpy.lib.tests.test_io'
+203005 INFO: Analyzing hidden import 'numpy.lib.tests.test_loadtxt'
+203082 INFO: Analyzing hidden import 'numpy.lib.tests.test_mixins'
+203105 INFO: Analyzing hidden import 'numpy.lib.tests.test_nanfunctions'
+203217 INFO: Analyzing hidden import 'numpy.lib.tests.test_packbits'
+203251 INFO: Analyzing hidden import 'numpy.lib.tests.test_polynomial'
+203285 INFO: Analyzing hidden import 'numpy.lib.tests.test_recfunctions'
+203368 INFO: Analyzing hidden import 'numpy.lib.tests.test_regression'
+203392 INFO: Analyzing hidden import 'numpy.lib.tests.test_shape_base'
+203462 INFO: Analyzing hidden import 'numpy.lib.tests.test_stride_tricks'
+203511 INFO: Analyzing hidden import 'numpy.lib.tests.test_twodim_base'
+203556 INFO: Analyzing hidden import 'numpy.lib.tests.test_type_check'
+203599 INFO: Analyzing hidden import 'numpy.lib.tests.test_ufunclike'
+203615 INFO: Analyzing hidden import 'numpy.lib.tests.test_utils'
+203629 INFO: Analyzing hidden import 'numpy.lib.user_array'
+203637 INFO: Analyzing hidden import 'numpy.linalg.lapack_lite'
+203651 INFO: Analyzing hidden import 'numpy.linalg.tests'
+203652 INFO: Analyzing hidden import 'numpy.linalg.tests.test_deprecations'
+203662 INFO: Analyzing hidden import 'numpy.linalg.tests.test_linalg'
+203827 INFO: Analyzing hidden import 'numpy.linalg.tests.test_regression'
+203849 INFO: Analyzing hidden import 'numpy.ma.tests'
+203849 INFO: Analyzing hidden import 'numpy.ma.tests.test_arrayobject'
+203861 INFO: Analyzing hidden import 'numpy.ma.tests.test_core'
+204286 INFO: Analyzing hidden import 'numpy.ma.tests.test_deprecations'
+204300 INFO: Analyzing hidden import 'numpy.ma.tests.test_extras'
+204460 INFO: Analyzing hidden import 'numpy.ma.tests.test_mrecords'
+204508 INFO: Analyzing hidden import 'numpy.ma.tests.test_old_ma'
+204602 INFO: Analyzing hidden import 'numpy.ma.tests.test_regression'
+204617 INFO: Analyzing hidden import 'numpy.ma.tests.test_subclassing'
+204655 INFO: Analyzing hidden import 'numpy.matrixlib.tests'
+204656 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_defmatrix'
+204703 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_interaction'
+204736 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_masked_matrix'
+204764 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_matrix_linalg'
+204778 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_multiarray'
+204788 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_numeric'
+204798 INFO: Analyzing hidden import 'numpy.matrixlib.tests.test_regression'
+204809 INFO: Analyzing hidden import 'numpy.polynomial.tests'
+204809 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_chebyshev'
+204862 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_classes'
+204912 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_hermite'
+204962 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_hermite_e'
+205011 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_laguerre'
+205059 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_legendre'
+205109 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_polynomial'
+205171 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_polyutils'
+205188 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_printing'
+205225 INFO: Analyzing hidden import 'numpy.polynomial.tests.test_symbol'
+205246 INFO: Analyzing hidden import 'numpy.random.tests'
+205246 INFO: Analyzing hidden import 'numpy.random.tests.data'
+205247 INFO: Analyzing hidden import 'numpy.random.tests.test_direct'
+205295 INFO: Analyzing hidden import 'numpy.random.tests.test_extending'
+205331 INFO: Processing standard module hook 'hook-numba.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+205399 INFO: Processing standard module hook 'hook-llvmlite.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+214597 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+217296 INFO: Analyzing hidden import 'numpy.random.tests.test_generator_mt19937'
+217511 INFO: Analyzing hidden import 'numpy.random.tests.test_generator_mt19937_regressions'
+217535 INFO: Analyzing hidden import 'numpy.random.tests.test_random'
+217665 INFO: Analyzing hidden import 'numpy.random.tests.test_randomstate'
+217820 INFO: Analyzing hidden import 'numpy.random.tests.test_randomstate_regression'
+217848 INFO: Analyzing hidden import 'numpy.random.tests.test_regression'
+217870 INFO: Analyzing hidden import 'numpy.random.tests.test_seed_sequence'
+217885 INFO: Analyzing hidden import 'numpy.random.tests.test_smoke'
+217957 INFO: Analyzing hidden import 'numpy.testing.print_coercion_tables'
+217978 INFO: Analyzing hidden import 'numpy.testing.tests'
+217979 INFO: Analyzing hidden import 'numpy.testing.tests.test_utils'
+218123 INFO: Analyzing hidden import 'numpy.tests'
+218124 INFO: Analyzing hidden import 'numpy.tests.test__all__'
+218134 INFO: Analyzing hidden import 'numpy.tests.test_configtool'
+218150 INFO: Analyzing hidden import 'numpy.tests.test_ctypeslib'
+218186 INFO: Analyzing hidden import 'numpy.tests.test_lazyloading'
+218199 INFO: Analyzing hidden import 'numpy.tests.test_matlib'
+218212 INFO: Analyzing hidden import 'numpy.tests.test_numpy_config'
+218225 INFO: Analyzing hidden import 'numpy.tests.test_numpy_version'
+218239 INFO: Analyzing hidden import 'numpy.tests.test_public_api'
+218277 INFO: Analyzing hidden import 'numpy.tests.test_reloading'
+218293 INFO: Analyzing hidden import 'numpy.tests.test_scripts'
+218306 INFO: Analyzing hidden import 'numpy.tests.test_warnings'
+218321 INFO: Analyzing hidden import 'numpy.typing.mypy_plugin'
+218342 INFO: Analyzing hidden import 'numpy.typing.tests'
+218343 INFO: Analyzing hidden import 'numpy.typing.tests.test_isfile'
+218354 INFO: Analyzing hidden import 'numpy.typing.tests.test_runtime'
+218371 INFO: Analyzing hidden import 'numpy.typing.tests.test_typing'
+218393 INFO: Processing module hooks (post-graph stage)...
+218403 WARNING: Hidden import "pycparser.lextab" not found!
+218403 WARNING: Hidden import "pycparser.yacctab" not found!
+218993 INFO: Performing binary vs. data reclassification (4561 entries)
+248179 INFO: Looking for ctypes DLLs
+248626 INFO: Analyzing run-time hooks ...
+248632 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+248648 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+248662 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+248677 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+248689 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+248702 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+248714 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+248887 INFO: Creating base_library.zip...
+248918 INFO: Looking for dynamic libraries
+251507 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\shiboken6', 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy.libs', 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\llvmlite.libs']
+251507 INFO: Extra DLL search directories (PATH): ['C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6']
+261787 WARNING: Library not found: could not resolve 'fbclient.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\plugins\\sqldrivers\\qsqlibase.dll'.
+261787 WARNING: Library not found: could not resolve 'MIMAPI64.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\plugins\\sqldrivers\\qsqlmimer.dll'.
+261788 WARNING: Library not found: could not resolve 'OCI.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\plugins\\sqldrivers\\qsqloci.dll'.
+261788 WARNING: Library not found: could not resolve 'LIBPQ.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\plugins\\sqldrivers\\qsqlpsql.dll'.
+261789 WARNING: Library not found: could not resolve 'Qt6QuickShapesDesignHelpers.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\qml\\QtQuick\\Shapes\\DesignHelpers\\qtquickshapesdesignhelpersplugin.dll'.
+261791 WARNING: Library not found: could not resolve 'tbb12.dll', dependency of 'C:\\Users\\olawo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numba\\np\\ufunc\\tbbpool.cp313-win_amd64.pyd'.
+262127 INFO: Warnings written to C:\Users\olawo\Downloads\Beat Vault\5-19-2026\build\BeatVault\warn-BeatVault.txt
+262260 INFO: Graph cross-reference written to C:\Users\olawo\Downloads\Beat Vault\5-19-2026\build\BeatVault\xref-BeatVault.html
+262634 INFO: checking PYZ
+262635 INFO: Building PYZ because PYZ-00.toc is non existent
+262635 INFO: Building PYZ (ZlibArchive) C:\Users\olawo\Downloads\Beat Vault\5-19-2026\build\BeatVault\PYZ-00.pyz
+264159 INFO: Building PYZ (ZlibArchive) C:\Users\olawo\Downloads\Beat Vault\5-19-2026\build\BeatVault\PYZ-00.pyz completed successfully.
+264318 INFO: checking PKG
+264319 INFO: Building PKG because PKG-00.toc is non existent
+264319 INFO: Building PKG (CArchive) BeatVault.pkg
+388103 INFO: Building PKG (CArchive) BeatVault.pkg completed successfully.
+388242 INFO: Bootloader C:\Users\olawo\AppData\Local\Programs\Python\Python313\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+388242 INFO: checking EXE
+388242 INFO: Building EXE because EXE-00.toc is non existent
+388242 INFO: Building EXE from EXE-00.toc
+388243 INFO: Copying bootloader EXE to C:\Users\olawo\Downloads\Beat Vault\5-19-2026\dist\BeatVault.exe
+388335 INFO: Copying icon to EXE
+388385 INFO: Copying 0 resources to EXE
+388385 INFO: Embedding manifest in EXE
+388435 INFO: Appending PKG archive to EXE
+388744 INFO: Fixing EXE headers
+390346 INFO: Building EXE from EXE-00.toc completed successfully.
+390473 INFO: Build complete! The results are available in: C:\Users\olawo\Downloads\Beat Vault\5-19-2026\dist

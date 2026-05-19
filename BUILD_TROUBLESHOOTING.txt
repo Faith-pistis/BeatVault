@@ -1,0 +1,22 @@
+If the dist folder is empty after building:
+
+1. Run build_windows.bat by double-clicking it, or from Command Prompt:
+   build_windows.bat
+
+2. Wait until the final SUCCESS message appears.
+
+3. The one-file EXE should be:
+   dist\BeatVault.exe
+
+4. If that does not work, run the folder build:
+   build_windows_folder.bat
+
+5. The folder-build EXE should be:
+   dist\BeatVault\BeatVault.exe
+
+Common causes of an empty dist folder:
+- PyInstaller was not installed in the Python environment used by the .bat file.
+- The .bat was run from the wrong directory.
+- Python command points to a different Python install.
+- Build failed above but the terminal was closed before reading the error.
+- Antivirus quarantined the generated exe.

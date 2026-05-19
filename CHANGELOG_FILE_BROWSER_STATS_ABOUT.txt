@@ -1,0 +1,6 @@
+BeatVault update:
+- Added BeatVault-styled attach-audio browser with Back, Forward, and Up navigation.
+- Statistics now appears inside the main app instead of a popup.
+- Statistics includes cards, year tiles, and a monthly trendline for the selected year.
+- Years are sorted from the beat Date field.
+- About is now an in-app page with more professional product text.

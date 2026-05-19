@@ -1,0 +1,4 @@
+BeatVault update:
+- Added moving playhead indicators for both main waveform playback and catalog-row playback.
+- Backup / Export now opens a cloud backup setup dialog for OneDrive or Google Drive synced folders.
+- Key field is now split into two dropdowns: root note A-G with sharps, and mode Maj/Min.

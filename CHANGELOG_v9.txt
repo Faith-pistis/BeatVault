@@ -1,0 +1,4 @@
+BeatVault update:
+- Fixed Backup/Export freeze by removing the native Windows folder browser.
+- The cloud setup now uses an Enter Path button so you can paste/type the OneDrive or Google Drive folder path.
+- Auto-detection still fills common OneDrive/Google Drive folders when available.
